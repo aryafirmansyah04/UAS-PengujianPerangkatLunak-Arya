@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Demoblaze Full Automation Suite" verbose="1">
+
+    <test name="User Authentication Tests">
+        <classes>
+            <class name="com.praktikum.testing.otomation.tests.UserLoginTest"/>
+        </classes>
+    </test>
+
+    <test name="Product Exploration Tests">
+        <classes>
+            <class name="com.praktikum.testing.otomation.tests.ProductTest"/>
+        </classes>
+    </test>
+
+    <test name="Shopping Cart and Purchase Flow">
+        <classes>
+            <class name="com.praktikum.testing.otomation.tests.CheckoutTest"/>
+        </classes>
+    </test>
+
+</suite>
